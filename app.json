@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "VoltWatch",
+    "slug": "voltwatch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#06080F",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.voltwatch.app"
+    },
+    "android": {
+      "package": "com.voltwatch.app",
+      "permissions": ["NOTIFICATIONS", "INTERNET", "ACCESS_NETWORK_STATE"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "scheme": "voltwatch",
+    "extra": {
+      "router": { "origin": false }
+    }
+  }
+}
